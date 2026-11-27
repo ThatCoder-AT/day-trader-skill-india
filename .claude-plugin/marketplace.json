@@ -1,0 +1,5 @@
+{
+  "name": "day-trader-skill-india",
+  "owner": {"name": "Day Trader Skill India"},
+  "plugins": [{"name": "day-trader-skill-india", "source": "./", "description": "NSE and BSE trading research in IST and INR."}]
+}

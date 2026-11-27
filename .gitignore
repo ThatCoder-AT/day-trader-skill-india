@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+trader/
+# Provider captures are local-only. Keep provenance and synthetic test inputs.
+tests/fixtures/*
+!tests/fixtures/provenance.json

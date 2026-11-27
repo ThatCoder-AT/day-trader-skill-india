@@ -1,0 +1,68 @@
+{
+  "captures": [
+    {
+      "file": "RELIANCE-60d5m.json.gz",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RELIANCE.NS?range=60d&interval=5m",
+      "captured_at": "2026-11-27T23:55:00+05:30",
+      "raw_sha256": "0bdca59aa5dce3f473763c72b3ec646067adee213620033ee4f41f3619bedd01",
+      "sessions": 60,
+      "first": "2026-08-31",
+      "last": "2026-11-27",
+      "kind": "real provider capture"
+    },
+    {
+      "file": "NIFTY-60d5m.json.gz",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/^NSEI?range=60d&interval=5m",
+      "captured_at": "2026-11-27T23:55:00+05:30",
+      "raw_sha256": "bba6190fae2271060b68e516e68fd856a494b47dbf190acbab6bd2aecd6a4ae9",
+      "sessions": 60,
+      "first": "2026-08-31",
+      "last": "2026-11-27",
+      "kind": "real provider capture"
+    },
+    {
+      "file": "contracts.csv",
+      "source_url": "https://api.kite.trade/instruments",
+      "kind": "real rows selected without changing values",
+      "captured_at": "2026-11-27T23:55:00+05:30"
+    },
+    {
+      "file": "announcements.json",
+      "source_url": "https://www.nseindia.com/api/corporate-announcements?index=equities",
+      "kind": "real exchange capture",
+      "captured_at": "2026-11-27T23:55:00+05:30"
+    },
+    {
+      "file": "listings.json",
+      "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+      "kind": "normalised EQ rows",
+      "captured_at": "2026-11-27T23:55:00+05:30"
+    },
+    {
+      "file": "calendar.json",
+      "source_url": "https://www.nseindia.com/api/holiday-master?type=trading",
+      "kind": "normalised NSE holidays and separately sourced Muhurat hours",
+      "captured_at": "2026-11-27T23:55:00+05:30"
+    },
+    {
+      "file": "option-chain.json",
+      "source_url": "https://www.nseindia.com/api/option-chain-v3?type=Indices&symbol=NIFTY&expiry=01-Dec-2026",
+      "kind": "NSE response for the exact expiry, timestamped inside the response"
+    },
+    {
+      "file": "pit.json",
+      "source_url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-01-2026&to_date=27-11-2026&symbol=RELIANCE",
+      "kind": "normalised real public exchange disclosures"
+    },
+    {
+      "file": "results-reliance.json",
+      "source_url": "https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+      "kind": "figures transcribed from page 1 of issuer results"
+    },
+    {
+      "file": "orb-0930.json",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RELIANCE.NS?range=60d&interval=5m",
+      "kind": "scan derived from captured five-minute bars"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "day-trader-skill-india",
+  "version": "1.0.0",
+  "description": "Eleven paper-first NSE and BSE trading research skills for Claude.",
+  "license": "MIT",
+  "skills": "./"
+}

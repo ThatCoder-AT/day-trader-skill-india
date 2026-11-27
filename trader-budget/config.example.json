@@ -1,0 +1,229 @@
+{
+  "currency": "INR",
+  "timezone": "Asia/Kolkata",
+  "paper": true,
+  "budget": 100000,
+  "cash_buffer_pct": 10,
+  "max_position_pct": 30,
+  "min_order_inr": 100,
+  "max_order_inr": 30000,
+  "max_loss_per_trade_inr": 1000,
+  "max_daily_loss_inr": 3000,
+  "max_trades_per_day": 3,
+  "max_orders_per_day": 10,
+  "min_reward_risk": 1,
+  "max_lots": 5,
+  "max_cash_qty": 10000,
+  "max_margin_utilisation": 0.5,
+  "max_delta_exposure_inr": 200000,
+  "min_average_turnover_inr": 10000000,
+  "max_quote_age_seconds": 120,
+  "approval_ttl_seconds": 120,
+  "pre_open": [
+    "09:00",
+    "09:15"
+  ],
+  "no_entries_before": "09:30",
+  "no_entries_after": "15:00",
+  "flat_by": "15:15",
+  "broker_square_off": null,
+  "session_controls": {},
+  "allow_naked_option_selling": false,
+  "allow_short": false,
+  "allow_expiry_day": false,
+  "expiry_warning_days": 3,
+  "blocked": [],
+  "segments": {
+    "cash": {
+      "paper_only": true
+    },
+    "index_futures": {
+      "paper_only": true
+    },
+    "stock_futures": {
+      "paper_only": true
+    },
+    "index_options": {
+      "paper_only": true
+    },
+    "stock_options": {
+      "paper_only": true
+    }
+  },
+  "broker": {
+    "adapter": "kite",
+    "connector_order_tool": "configure the installed connector tool",
+    "requires_approval": true
+  },
+  "http_user_agent": "day-trader-skill-india/1.0 (replace with your contact)",
+  "option_model": {
+    "last_updated": null,
+    "source_url": null,
+    "risk_free_rate": null,
+    "iv": null,
+    "dividend_yield": null
+  },
+  "cost_model": {
+    "last_updated": null,
+    "source_url": null,
+    "max_age_days": 30,
+    "profiles": {
+      "cash:MIS": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "cash:CNC": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "index_futures:MIS": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "index_futures:NRML": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "stock_futures:MIS": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "stock_futures:NRML": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "index_options:MIS": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "index_options:NRML": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "stock_options:MIS": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      },
+      "stock_options:NRML": {
+        "brokerage_rate": null,
+        "brokerage_cap_per_order": null,
+        "brokerage_flat_per_order": null,
+        "stt_buy": null,
+        "stt_sell": null,
+        "ctt_buy": null,
+        "ctt_sell": null,
+        "exchange_rate": null,
+        "sebi_rate": null,
+        "stamp_buy": null,
+        "stamp_sell": null,
+        "gst_rate": null,
+        "dp_per_sell": null
+      }
+    }
+  },
+  "retail_api_rules": {
+    "last_updated": "2026-11-27",
+    "source_url": "https://archives.nseindia.com/content/circulars/INSP77559.pdf",
+    "max_age_days": 30,
+    "note": "Framework applied from 1 April 2026. Verify broker onboarding, static IP, order tagging, authentication and exchange registration requirements for your API use. The November 2026 exchange circular addresses misuse of static IP facilities. This startup note is not legal approval."
+  }
+}
