@@ -99,4 +99,4 @@ Free Yahoo chart data is unofficial and can lag. The NSE quote fallback can be u
 
 ## Licence and credits
 
-The India edition is maintained by [ThatCoder-AT](https://github.com/ThatCoder-AT) and is based on Day Trader Skill by Jake Schincariol. The [MIT licence](LICENSE) credits the original work and the India edition modifications.
+Maintained by [ThatCoder-AT](https://github.com/ThatCoder-AT). Released under the [MIT licence](LICENSE).
